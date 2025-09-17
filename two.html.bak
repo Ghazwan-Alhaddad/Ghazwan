@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="stylesheet" type="text/css" href="../css/index.css">
+	
+	
+	
+	
+	
+	</head>
+<body class="bod">
+	
+    <div class="parent">
+        <header>
+            <img src="../Image/other/image.png">
+            <h2>مرحبا بكم في مكتبة المعرفة الالكترونية</h2>
+        </header>
+        <nav>
+            <a href="index.html"><li>الرئيسية</li></a>
+            <a href="two.html"><li>الاقسام</li></a>
+            <a href="third.html"><li>تواصل معنا</li></a>
+        </nav>
+    <section class="space">  
+        
+    <div>
+	
+	
+	
+            
+           
+	</div>
+        
+            <p class="hello">مرحبا بكم في اقسام مكتبة المعرفة</p> 
+        
+            <article>
+                <a href="../Health/health.html"><img src="../Image/medicine/medicine.jpeg" alt="" class="sty">
+                <p class="desc">HEALTH</p></a>
+            </article>
+                <p class="clearr"></p>
+            <article>
+                    <a href="../Engineering/engineering.html"><img src="../Image/engineering/engineering.jpeg" alt="" class="sty">
+                    <p class="desc">ENGINEERIG</p></a>
+            </article>
+                <p class="clearr"></p>
+            <article>
+                <a href="../Computer/comouter.html"><img src="../Image/computer/CS/CS.jpeg" alt="" class="sty">
+                <p class="desc">COMPUTER</p></a>
+            </article>
+                <p class="clearr"></p>
+            <article>
+                    <a href="../Other/other.html"><img src="../Image/other/MAQASED.jpg" alt="" class="sty">
+                    <p class="desc">OTHER</p></a>
+            </article>
+                
+        </section>
+	  
+            <footer>
+                
+                <div>
+                    <ul>
+                        <li><a href="one.html">الرئيسية</a></li>
+                        <li><a href="two.html">الاقسام</a></li>
+                        <li><a href="../Health/medicine.html">طب</a></li>
+                        <li><a href="../Health/pharmaceutics.html">صيدلة</a></li>
+                        <li><a href="../Health/dentistry.html">طب اسنان</a></li>
+                        <li><a href="../Health/nursing.html">تمريض</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <ul>
+                        <li><a href="../Computer/programming.html">برمجة</a></li>
+                        <li><a href="../Computer/AI.html">ذكا اصطناعي</a></li>
+                        <li><a href="../Computer/CS.html">علوم حاسوب</a></li>
+                        <li><a href="../Computer/CYS.html">امن سيبراني</a></li>
+                        <li><a href="../Engineering/engineering.html">هندسة</a></li>
+                        <li><a href="../Other/other.html">كتب اخرى</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <ul>
+                        <li><a href="third.html">تواصل معنا</a></li>
+                    </ul>
+                </div>
+            </footer>
+    </div>
+</body>
+</html>
